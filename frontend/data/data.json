@@ -1,6 +1,496 @@
 [
   {
     "race_info": {
+      "id": "202609050611&rf=race_list",
+      "name": "朝日杯FS",
+      "date": "2026-12-20",
+      "track": "JRA",
+      "distance": "芝1600m",
+      "weather": "-",
+      "condition": "-",
+      "status": "upcoming",
+      "results": null,
+      "has_past_data": true
+    },
+    "horses": [
+      {
+        "number": 1,
+        "name": "ニシノフランケン",
+        "jockey": "幸",
+        "odds": 87.5,
+        "popularity": 14,
+        "win_probability": 0.028,
+        "expected_return": 1.42,
+        "score_si": 0.85,
+        "classification": "高EV伏兵",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 34.1,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 2,
+        "name": "ブルージェイ",
+        "jockey": "ルメール",
+        "odds": 6.1,
+        "popularity": 3,
+        "win_probability": 0.071,
+        "expected_return": 0.43,
+        "score_si": 1.69,
+        "classification": "一般馬",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 35.1,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 3,
+        "name": "レゾルーティオ",
+        "jockey": "西村淳",
+        "odds": 148.8,
+        "popularity": 17,
+        "win_probability": 0.04,
+        "expected_return": 2.01,
+        "score_si": 1.18,
+        "classification": "高EV伏兵",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 33.2,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 4,
+        "name": "サトノハクマイ",
+        "jockey": "戸崎圭",
+        "odds": 5.0,
+        "popularity": 2,
+        "win_probability": 0.053,
+        "expected_return": 0.26,
+        "score_si": 1.42,
+        "classification": "危険な人気馬",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 34.0,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 5,
+        "name": "ブレイクソロ",
+        "jockey": "横山武",
+        "odds": 41.9,
+        "popularity": 10,
+        "win_probability": 0.053,
+        "expected_return": 2.21,
+        "score_si": 1.42,
+        "classification": "高EV伏兵",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 34.0,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 6,
+        "name": "ロンドンガーズ",
+        "jockey": "川田将雅",
+        "odds": 62.3,
+        "popularity": 13,
+        "win_probability": 0.014,
+        "expected_return": 0.71,
+        "score_si": 0.22,
+        "classification": "一般馬",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 35.9,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 7,
+        "name": "ティフォシ",
+        "jockey": "Ｍデムーロ",
+        "odds": 116.7,
+        "popularity": 15,
+        "win_probability": 0.028,
+        "expected_return": 1.41,
+        "score_si": 0.85,
+        "classification": "高EV伏兵",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 33.8,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 8,
+        "name": "イッペイ",
+        "jockey": "浜中",
+        "odds": 19.3,
+        "popularity": 9,
+        "win_probability": 0.046,
+        "expected_return": 0.89,
+        "score_si": 1.3,
+        "classification": "一般馬",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 34.1,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 9,
+        "name": "カレンハウ",
+        "jockey": "松若",
+        "odds": 43.7,
+        "popularity": 11,
+        "win_probability": 0.049,
+        "expected_return": 2.13,
+        "score_si": 1.35,
+        "classification": "高EV伏兵",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 32.8,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 10,
+        "name": "トウシンマジック",
+        "jockey": "武豊",
+        "odds": 12.5,
+        "popularity": 7,
+        "win_probability": 0.068,
+        "expected_return": 0.85,
+        "score_si": 1.66,
+        "classification": "一般馬",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 33.0,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 11,
+        "name": "ブラッドバローズ",
+        "jockey": "松山",
+        "odds": 3.8,
+        "popularity": 1,
+        "win_probability": 0.093,
+        "expected_return": 0.35,
+        "score_si": 1.95,
+        "classification": "危険な人気馬",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 33.9,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 12,
+        "name": "ラスゲアード",
+        "jockey": "北村友",
+        "odds": 12.0,
+        "popularity": 6,
+        "win_probability": 0.096,
+        "expected_return": 1.15,
+        "score_si": 1.97,
+        "classification": "絶対軸",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 33.8,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 13,
+        "name": "シェフザーデ",
+        "jockey": "岩田望",
+        "odds": 6.9,
+        "popularity": 4,
+        "win_probability": 0.056,
+        "expected_return": 0.38,
+        "score_si": 1.47,
+        "classification": "一般馬",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 33.8,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 14,
+        "name": "ボーデコール",
+        "jockey": "津村",
+        "odds": 16.8,
+        "popularity": 8,
+        "win_probability": 0.111,
+        "expected_return": 1.87,
+        "score_si": 2.11,
+        "classification": "絶対軸",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 33.2,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 15,
+        "name": "ホウキフジ",
+        "jockey": "原",
+        "odds": 147.8,
+        "popularity": 16,
+        "win_probability": 0.017,
+        "expected_return": 0.87,
+        "score_si": 0.4,
+        "classification": "一般馬",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 34.9,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 16,
+        "name": "レッドレヴェリー",
+        "jockey": "吉村",
+        "odds": 209.1,
+        "popularity": 18,
+        "win_probability": 0.011,
+        "expected_return": 0.56,
+        "score_si": 0.0,
+        "classification": "一般馬",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 37.0,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 17,
+        "name": "レッチュベルク",
+        "jockey": "坂井",
+        "odds": 10.8,
+        "popularity": 5,
+        "win_probability": 0.123,
+        "expected_return": 1.33,
+        "score_si": 2.21,
+        "classification": "絶対軸",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": 32.8,
+        "speed_index": "-",
+        "condition_score": "-"
+      },
+      {
+        "number": 18,
+        "name": "ディープリメンバー",
+        "jockey": "古川吉",
+        "odds": 58.2,
+        "popularity": 12,
+        "win_probability": 0.042,
+        "expected_return": 2.1,
+        "score_si": 1.21,
+        "classification": "高EV伏兵",
+        "weight": "-",
+        "weight_change": "-",
+        "last_3f": "47.3",
+        "speed_index": "-",
+        "condition_score": "-"
+      }
+    ],
+    "portfolios": {
+      "strategy_a": [
+        {
+          "type": "単勝",
+          "numbers": [
+            17
+          ],
+          "odds": 10.8,
+          "hit_probability": 0.123
+        },
+        {
+          "type": "ワイド",
+          "numbers": [
+            14,
+            17
+          ],
+          "odds": 27.2,
+          "hit_probability": 0.041
+        },
+        {
+          "type": "ワイド",
+          "numbers": [
+            12,
+            17
+          ],
+          "odds": 19.4,
+          "hit_probability": 0.035
+        },
+        {
+          "type": "ワイド",
+          "numbers": [
+            11,
+            17
+          ],
+          "odds": 6.2,
+          "hit_probability": 0.034
+        }
+      ],
+      "strategy_b": [
+        {
+          "type": "馬連",
+          "numbers": [
+            14,
+            17
+          ],
+          "odds": 72.6,
+          "hit_probability": 0.02
+        },
+        {
+          "type": "馬連",
+          "numbers": [
+            12,
+            17
+          ],
+          "odds": 51.8,
+          "hit_probability": 0.018
+        },
+        {
+          "type": "馬連",
+          "numbers": [
+            11,
+            17
+          ],
+          "odds": 16.4,
+          "hit_probability": 0.017
+        },
+        {
+          "type": "馬連",
+          "numbers": [
+            2,
+            17
+          ],
+          "odds": 26.4,
+          "hit_probability": 0.013
+        },
+        {
+          "type": "馬連",
+          "numbers": [
+            10,
+            17
+          ],
+          "odds": 54.0,
+          "hit_probability": 0.013
+        },
+        {
+          "type": "3連複",
+          "numbers": [
+            12,
+            14,
+            17
+          ],
+          "odds": 174.2,
+          "hit_probability": 0.007
+        },
+        {
+          "type": "3連複",
+          "numbers": [
+            11,
+            14,
+            17
+          ],
+          "odds": 55.2,
+          "hit_probability": 0.006
+        },
+        {
+          "type": "3連複",
+          "numbers": [
+            11,
+            12,
+            17
+          ],
+          "odds": 39.4,
+          "hit_probability": 0.005
+        },
+        {
+          "type": "3連複",
+          "numbers": [
+            2,
+            14,
+            17
+          ],
+          "odds": 88.5,
+          "hit_probability": 0.005
+        },
+        {
+          "type": "3連複",
+          "numbers": [
+            10,
+            14,
+            17
+          ],
+          "odds": 181.4,
+          "hit_probability": 0.005
+        },
+        {
+          "type": "3連複",
+          "numbers": [
+            2,
+            12,
+            17
+          ],
+          "odds": 63.2,
+          "hit_probability": 0.004
+        },
+        {
+          "type": "3連複",
+          "numbers": [
+            2,
+            11,
+            17
+          ],
+          "odds": 20.0,
+          "hit_probability": 0.004
+        },
+        {
+          "type": "3連複",
+          "numbers": [
+            10,
+            12,
+            17
+          ],
+          "odds": 129.6,
+          "hit_probability": 0.004
+        },
+        {
+          "type": "3連複",
+          "numbers": [
+            10,
+            11,
+            17
+          ],
+          "odds": 41.0,
+          "hit_probability": 0.004
+        },
+        {
+          "type": "3連複",
+          "numbers": [
+            2,
+            10,
+            17
+          ],
+          "odds": 65.9,
+          "hit_probability": 0.003
+        }
+      ]
+    }
+  },
+  {
+    "race_info": {
       "id": "202606020111&rf=race_list",
       "name": "オーシャンS",
       "date": "2026-02-28",

@@ -17,10 +17,10 @@
         "number": 1,
         "name": "クロワデュノール",
         "jockey": "Ｃデムーロ",
-        "odds": 4.5,
+        "odds": 4.3,
         "popularity": 1,
         "win_probability": 0.058,
-        "expected_return": 0.26,
+        "expected_return": 0.25,
         "score_si": 0.7,
         "classification": "危険な人気馬",
         "weight": "-",
@@ -33,10 +33,10 @@
         "number": 2,
         "name": "ダノンデサイル",
         "jockey": "戸崎圭",
-        "odds": 5.4,
+        "odds": 5.1,
         "popularity": 2,
         "win_probability": 0.183,
-        "expected_return": 0.99,
+        "expected_return": 0.93,
         "score_si": 1.26,
         "classification": "絶対軸",
         "weight": "-",
@@ -49,7 +49,7 @@
         "number": 3,
         "name": "エコロディノス",
         "jockey": "田口",
-        "odds": 78.9,
+        "odds": 77.7,
         "popularity": 13,
         "win_probability": 0.048,
         "expected_return": 2.39,
@@ -65,7 +65,7 @@
         "number": 4,
         "name": "アドマイヤテラ",
         "jockey": "岩田康",
-        "odds": 72.0,
+        "odds": 70.9,
         "popularity": 12,
         "win_probability": 0.034,
         "expected_return": 1.68,
@@ -81,10 +81,10 @@
         "number": 5,
         "name": "ファミリータイム",
         "jockey": "菅原明",
-        "odds": 31.5,
+        "odds": 32.8,
         "popularity": 10,
         "win_probability": 0.083,
-        "expected_return": 2.6,
+        "expected_return": 2.71,
         "score_si": 0.87,
         "classification": "高EV伏兵",
         "weight": "-",
@@ -97,7 +97,7 @@
         "number": 6,
         "name": "ヴェルテンベルク",
         "jockey": "横山典",
-        "odds": 93.8,
+        "odds": 86.3,
         "popularity": 16,
         "win_probability": 0.036,
         "expected_return": 1.81,
@@ -113,7 +113,7 @@
         "number": 7,
         "name": "コスモキュランダ",
         "jockey": "丹内",
-        "odds": 52.1,
+        "odds": 50.1,
         "popularity": 11,
         "win_probability": 0.011,
         "expected_return": 0.54,
@@ -129,10 +129,10 @@
         "number": 8,
         "name": "メイショウタバル",
         "jockey": "武豊",
-        "odds": 8.1,
+        "odds": 8.5,
         "popularity": 5,
         "win_probability": 0.025,
-        "expected_return": 0.2,
+        "expected_return": 0.21,
         "score_si": 0.29,
         "classification": "一般馬",
         "weight": "-",
@@ -145,7 +145,7 @@
         "number": 9,
         "name": "スティンガーグラス",
         "jockey": "マーカンド",
-        "odds": 85.5,
+        "odds": 80.6,
         "popularity": 14,
         "win_probability": 0.032,
         "expected_return": 1.61,
@@ -161,10 +161,10 @@
         "number": 10,
         "name": "マスカレードボール",
         "jockey": "ルメール",
-        "odds": 7.0,
+        "odds": 6.9,
         "popularity": 4,
         "win_probability": 0.049,
-        "expected_return": 0.34,
+        "expected_return": 0.33,
         "score_si": 0.61,
         "classification": "一般馬",
         "weight": "-",
@@ -177,10 +177,10 @@
         "number": 11,
         "name": "レガレイラ",
         "jockey": "岩田望",
-        "odds": 6.0,
+        "odds": 6.2,
         "popularity": 3,
         "win_probability": 0.103,
-        "expected_return": 0.62,
+        "expected_return": 0.64,
         "score_si": 0.98,
         "classification": "一般馬",
         "weight": "-",
@@ -193,7 +193,7 @@
         "number": 12,
         "name": "ヘデントール",
         "jockey": "プーシャン",
-        "odds": 88.4,
+        "odds": 80.8,
         "popularity": 15,
         "win_probability": 0.063,
         "expected_return": 3.14,
@@ -209,10 +209,10 @@
         "number": 13,
         "name": "ロブチェン",
         "jockey": "松山",
-        "odds": 9.1,
+        "odds": 9.4,
         "popularity": 6,
         "win_probability": 0.027,
-        "expected_return": 0.25,
+        "expected_return": 0.26,
         "score_si": 0.33,
         "classification": "一般馬",
         "weight": "-",
@@ -225,10 +225,10 @@
         "number": 14,
         "name": "ジュウリョクピエロ",
         "jockey": "今村",
-        "odds": 14.2,
+        "odds": 17.4,
         "popularity": 8,
         "win_probability": 0.118,
-        "expected_return": 1.67,
+        "expected_return": 2.05,
         "score_si": 1.04,
         "classification": "絶対軸",
         "weight": "-",
@@ -241,12 +241,12 @@
         "number": 15,
         "name": "バステール",
         "jockey": "川田",
-        "odds": 20.8,
+        "odds": 19.6,
         "popularity": 9,
         "win_probability": 0.058,
-        "expected_return": 1.21,
+        "expected_return": 1.14,
         "score_si": 0.7,
-        "classification": "高EV伏兵",
+        "classification": "一般馬",
         "weight": "-",
         "weight_change": "-",
         "last_3f": 34.9,
@@ -277,7 +277,7 @@
           "numbers": [
             2
           ],
-          "odds": 5.4,
+          "odds": 5.1,
           "hit_probability": 0.183
         },
         {
@@ -286,7 +286,7 @@
             2,
             14
           ],
-          "odds": 11.5,
+          "odds": 13.3,
           "hit_probability": 0.065
         },
         {
@@ -295,7 +295,7 @@
             2,
             11
           ],
-          "odds": 4.9,
+          "odds": 4.7,
           "hit_probability": 0.057
         },
         {
@@ -304,7 +304,7 @@
             2,
             5
           ],
-          "odds": 25.5,
+          "odds": 25.1,
           "hit_probability": 0.046
         }
       ],
@@ -315,7 +315,7 @@
             2,
             14
           ],
-          "odds": 30.7,
+          "odds": 35.5,
           "hit_probability": 0.032
         },
         {
@@ -324,7 +324,7 @@
             2,
             11
           ],
-          "odds": 13.0,
+          "odds": 12.6,
           "hit_probability": 0.028
         },
         {
@@ -333,7 +333,7 @@
             2,
             5
           ],
-          "odds": 68.0,
+          "odds": 66.9,
           "hit_probability": 0.023
         },
         {
@@ -342,7 +342,7 @@
             2,
             16
           ],
-          "odds": 27.2,
+          "odds": 25.7,
           "hit_probability": 0.021
         },
         {
@@ -351,7 +351,7 @@
             2,
             12
           ],
-          "odds": 190.9,
+          "odds": 164.8,
           "hit_probability": 0.017
         },
         {
@@ -361,7 +361,7 @@
             11,
             14
           ],
-          "odds": 36.8,
+          "odds": 44.0,
           "hit_probability": 0.011
         },
         {
@@ -371,7 +371,7 @@
             5,
             14
           ],
-          "odds": 193.2,
+          "odds": 232.9,
           "hit_probability": 0.009
         },
         {
@@ -381,7 +381,7 @@
             14,
             16
           ],
-          "odds": 77.3,
+          "odds": 89.4,
           "hit_probability": 0.008
         },
         {
@@ -391,7 +391,7 @@
             5,
             11
           ],
-          "odds": 81.6,
+          "odds": 83.0,
           "hit_probability": 0.008
         },
         {
@@ -401,7 +401,7 @@
             11,
             16
           ],
-          "odds": 32.7,
+          "odds": 31.9,
           "hit_probability": 0.007
         },
         {
@@ -411,7 +411,7 @@
             12,
             14
           ],
-          "odds": 542.3,
+          "odds": 573.6,
           "hit_probability": 0.007
         },
         {
@@ -421,7 +421,7 @@
             11,
             12
           ],
-          "odds": 229.1,
+          "odds": 204.4,
           "hit_probability": 0.006
         },
         {
@@ -431,7 +431,7 @@
             5,
             16
           ],
-          "odds": 171.5,
+          "odds": 168.6,
           "hit_probability": 0.006
         },
         {
@@ -441,7 +441,7 @@
             5,
             12
           ],
-          "odds": 1202.9,
+          "odds": 1081.3,
           "hit_probability": 0.005
         },
         {
@@ -451,7 +451,7 @@
             12,
             16
           ],
-          "odds": 481.2,
+          "odds": 415.4,
           "hit_probability": 0.004
         }
       ]
